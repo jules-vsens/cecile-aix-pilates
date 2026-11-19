@@ -35,17 +35,16 @@ Cherche `class="formules"`. Il y a trois cartes : À l'unité, Abonnement (la ca
 
 ### Ajouter un créneau
 - La carte du créneau : cherche `class="creneau card"`.
-- Les messages de réservation WhatsApp et SMS disent « du mardi 9h » : cherche `mardi%209h`.
+- Les messages de réservation WhatsApp et SMS disent « du lundi 20h30 » : cherche `lundi%2020h30`.
 - Les horaires pour Google : `openingHoursSpecification` dans le JSON-LD.
-- Les mentions « Mardi 9h » dans la pastille du haut (`class="dispo"`) et la barre mobile (`barre-places`).
+- Les mentions « Lundi 20h30 » dans la pastille du haut (`class="dispo"`) et la barre mobile (`barre-places`).
 
 ### Photos et logo
 Les photos sont dans `images/`, recadrées et compressées (moins de 200 Ko chacune) :
 `hero.jpg` (3:4), `portrait.jpg` (4:5), `studio.jpg` (4:3) et `og.jpg` (1200 × 630, l'image affichée quand on partage le lien).
 Pour changer une photo, remplace le fichier en gardant le même nom et le même format.
 
-Le logo n'est pas encore là : remplace `<span class="logo-ph" …>logo</span>` par
-`<img src="images/logo.svg" alt="" width="36" height="36">`.
+Le logo est vectorisé : `images/logo.svg` (logo complet) et `images/logo-symbole.svg` (symbole seul, utilisé dans l'en-tête, le favicon et le flyer). L'original est `images/logo.jpeg`.
 
 ### Réactiver les avis
 La section est en commentaire : cherche `AVIS`. Ne la réactive **qu'avec de vrais avis d'élèves de Pilates**, jamais des avis inventés ni des avis de patients du cabinet.
@@ -90,7 +89,7 @@ GitHub Pages met le site à jour en 1 à 2 minutes.
 ## Avant la vraie mise en ligne
 
 - [x] Photos et `images/og.jpg` ajoutées
-- [ ] Logo ajouté
+- [x] Logo ajouté
 - [ ] SIRET, adresse et e-mail complétés dans `mentions-legales.html`
 - [ ] Texte « Moi, c'est Cécile » relu et validé par Cécile
 - [ ] Communication validée par l'Ordre des masseurs-kinésithérapeutes (conseil départemental 13)

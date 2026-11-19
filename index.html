@@ -8,12 +8,12 @@
 <link rel="canonical" href="https://aixperiencepilates.fr/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Aixperience Pilates — Pilates à Aix-en-Provence avec une kiné danseuse">
-<meta property="og:description" content="Un Pilates encadré par une professionnelle de santé. Petits groupes de 10 personnes max, ouvert à tous, séance d'essai offerte. Le mardi à 9h, Aix-en-Provence.">
+<meta property="og:description" content="Un Pilates encadré par une professionnelle de santé. Petits groupes de 10 personnes max, ouvert à tous, séance d'essai offerte. Le lundi à 20h30, Aix-en-Provence.">
 <meta property="og:url" content="https://aixperiencepilates.fr/">
 <meta property="og:image" content="https://aixperiencepilates.fr/images/og.jpg">
 <meta property="og:locale" content="fr_FR">
 <meta name="theme-color" content="#F5EDE4">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='32' fill='%23EFDDD0'/><path d='M14 44 C24 20 40 14 50 22' fill='none' stroke='%236E2329' stroke-width='4' stroke-linecap='round'/></svg>">
+<link rel="icon" href="images/logo-symbole.svg" type="image/svg+xml">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -28,7 +28,7 @@
   "url": "https://aixperiencepilates.fr/",
   "telephone": "+33666151513",
   "image": "https://aixperiencepilates.fr/images/og.jpg",
-  "priceRange": "22 € - 180 €",
+  "priceRange": "22 € - 190 €",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "9 avenue des Infirmeries, Résidence Les Églantines",
@@ -38,9 +38,9 @@
   },
   "openingHoursSpecification": [{
     "@type": "OpeningHoursSpecification",
-    "dayOfWeek": "Tuesday",
-    "opens": "09:00",
-    "closes": "10:00"
+    "dayOfWeek": "Monday",
+    "opens": "20:30",
+    "closes": "21:30"
   }],
   "sameAs": ["https://www.instagram.com/aixperience_pilates/"],
   "founder": {
@@ -209,8 +209,8 @@ section{padding:clamp(4rem,9vw,6.5rem) 0}
 }
 .entete .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:4.5rem}
 .marque{display:flex;align-items:center;gap:.625rem;text-decoration:none;min-height:var(--tactile)}
-/* Emplacement logo : remplace le span .logo-ph par <img src="images/logo.svg" alt="" width="36" height="36"> */
-.logo-ph{width:36px;height:36px;border-radius:50%;border:1px dashed var(--terre);display:grid;place-items:center;font-size:.6rem;color:var(--bordeaux)}
+/* Logo : symbole vectorisé (images/logo-symbole.svg), logo complet dans images/logo.svg */
+.logo{width:40px;height:40px;display:block;flex:none}
 .marque .nom{font-size:var(--t-lg);font-weight:var(--moyen);letter-spacing:-.01em}
 .nav{display:flex;gap:.25rem;font-size:var(--t-sm)}
 .nav a{display:inline-flex;align-items:center;min-height:var(--tactile);padding:0 .75rem;border-radius:var(--r-sm);text-decoration:none;color:var(--encre-douce);transition:background-color .15s, color .15s}
@@ -418,7 +418,7 @@ details .contenu li{margin-bottom:.4rem}
 <header class="entete">
   <div class="wrap">
     <a class="marque" href="#top" aria-label="Aixperience Pilates, accueil">
-      <span class="logo-ph" aria-hidden="true">logo</span>
+      <img class="logo" src="images/logo-symbole.svg" alt="" width="40" height="40">
       <span class="nom">Aixperience Pilates</span>
     </a>
     <nav class="nav" aria-label="Navigation principale">
@@ -438,7 +438,7 @@ details .contenu li{margin-bottom:.4rem}
   <section class="hero">
     <div class="wrap">
       <div>
-        <a class="dispo" href="#cours"><span class="point" aria-hidden="true"></span><span>Mardi 9h · Places limitées à 10</span></a>
+        <a class="dispo" href="#cours"><span class="point" aria-hidden="true"></span><span>Lundi 20h30 · Places limitées à 10</span></a>
         <h1>Le Pilates, avec l'œil d'une <span class="script">kiné</span> et la précision d'une <span class="script">danseuse</span></h1>
         <p class="intro">Des cours en petit groupe à Aix-en-Provence, encadrés par une professionnelle de santé, pour renforcer ton corps en profondeur, en toute sécurité, et apprendre à mieux le connaître.</p>
         <div class="actions">
@@ -599,7 +599,7 @@ details .contenu li{margin-bottom:.4rem}
       <div>
         <div class="creneau card">
           <span class="badge">Chaque semaine</span>
-          <p class="jour chiffres">Mardi, 9h</p>
+          <p class="jour chiffres">Lundi, 20h30</p>
           <p class="detail">Au studio de danse DAVP, 9 avenue des Infirmeries, Aix-en-Provence.</p>
           <div class="limite">
             <span class="point" aria-hidden="true"></span>
@@ -650,7 +650,7 @@ details .contenu li{margin-bottom:.4rem}
           <p class="par-seance">Environ 16 € la séance</p>
           <span class="badge economie">Plus de 20 € d'économie par mois</span>
           <ul>
-            <li>Tous tes mardis, ta place est gardée</li>
+            <li>Tous tes lundis, ta place est gardée</li>
             <li>Sans engagement : tu arrêtes quand tu veux, en me prévenant avant le 25</li>
             <li>Pas de paiement en août, quand le cours est fermé</li>
           </ul>
@@ -659,9 +659,9 @@ details .contenu li{margin-bottom:.4rem}
         <article class="formule card">
           <h3>Carte 10 séances</h3>
           <p class="pour">Pour venir à ton rythme</p>
-          <p class="montant">180 €</p>
-          <p class="par-seance">Soit 18 € la séance</p>
-          <span class="badge badge-beige economie">40 € d'économie</span>
+          <p class="montant">190 €</p>
+          <p class="par-seance">Soit 19 € la séance</p>
+          <span class="badge badge-beige economie">30 € d'économie</span>
           <ul>
             <li>Valable 12 mois</li>
             <li>Idéal si tu ne peux pas venir chaque semaine</li>
@@ -680,7 +680,7 @@ details .contenu li{margin-bottom:.4rem}
           <summary>Conditions de l'abonnement et de la carte</summary>
           <div class="contenu">
             <ul>
-              <li>L'abonnement comprend un cours par semaine, tous les mardis. Il est sans engagement : tu peux l'arrêter en me prévenant avant le 25 du mois pour le mois suivant.</li>
+              <li>L'abonnement comprend un cours par semaine, tous les lundis. Il est sans engagement : tu peux l'arrêter en me prévenant avant le 25 du mois pour le mois suivant.</li>
               <li>Le cours est fermé en août et pendant les vacances de Noël. Tu ne paies pas l'abonnement en août.</li>
               <li>Une séance d'abonnement manquée n'est pas remboursée. Si tu me préviens au moins 24 h avant, tu peux la rattraper dans les 2 mois, sur un autre créneau dès qu'il y en aura.</li>
               <li>La carte 10 séances est nominative et valable 12 mois à partir de la date d'achat. Elle n'est pas remboursable ; en cas d'arrêt médical, sa validité est prolongée sur présentation d'un justificatif.</li>
@@ -788,7 +788,7 @@ details .contenu li{margin-bottom:.4rem}
         <div class="contenu"><p>Ça dépend de chacun, mais avec une séance par semaine, on sent souvent un meilleur gainage et une posture plus consciente au bout de quelques semaines. La régularité compte plus que l'intensité : c'est pour ça que je conseille l'abonnement.</p></div>
       </details>
       <details>
-        <summary>Et si je rate un mardi avec l'abonnement ?</summary>
+        <summary>Et si je rate un lundi avec l'abonnement ?</summary>
         <div class="contenu"><p>Préviens-moi au moins 24 h avant : tu pourras rattraper ta séance dans les 2 mois, sur un autre créneau dès qu'il y en aura. Et comme le cours est fermé en août, tu ne paies pas l'abonnement ce mois-là.</p></div>
       </details>
       <details>
@@ -808,10 +808,10 @@ details .contenu li{margin-bottom:.4rem}
     <div class="wrap">
       <p class="accroche">à très vite</p>
       <h2>Réserve ta séance d'essai offerte</h2>
-      <p>Le groupe du mardi 9h est limité à 10 personnes : <strong>prends vite ta place.</strong> Envoie-moi un message : je te réponds pour confirmer ta place et je t'envoie le questionnaire santé.</p>
+      <p>Le groupe du lundi 20h30 est limité à 10 personnes : <strong>prends vite ta place.</strong> Envoie-moi un message : je te réponds pour confirmer ta place et je t'envoie le questionnaire santé.</p>
       <div class="actions">
-        <a class="btn btn-plein btn-lg" href="https://wa.me/33666151513?text=Bonjour%20C%C3%A9cile%2C%20je%20souhaite%20r%C3%A9server%20ma%20s%C3%A9ance%20d%27essai%20offerte%20du%20mardi%209h." target="_blank" rel="noopener">M'écrire sur WhatsApp</a>
-        <a class="btn btn-ligne btn-lg" href="sms:+33666151513?&body=Bonjour%20C%C3%A9cile%2C%20je%20souhaite%20r%C3%A9server%20ma%20s%C3%A9ance%20d%27essai%20offerte%20du%20mardi%209h.">Envoyer un SMS</a>
+        <a class="btn btn-plein btn-lg" href="https://wa.me/33666151513?text=Bonjour%20C%C3%A9cile%2C%20je%20souhaite%20r%C3%A9server%20ma%20s%C3%A9ance%20d%27essai%20offerte%20du%20lundi%2020h30." target="_blank" rel="noopener">M'écrire sur WhatsApp</a>
+        <a class="btn btn-ligne btn-lg" href="sms:+33666151513?&body=Bonjour%20C%C3%A9cile%2C%20je%20souhaite%20r%C3%A9server%20ma%20s%C3%A9ance%20d%27essai%20offerte%20du%20lundi%2020h30.">Envoyer un SMS</a>
       </div>
       <p class="tel">Ou appelle-moi au <a href="tel:+33666151513">06 66 15 15 13</a></p>
     </div>
@@ -830,7 +830,7 @@ details .contenu li{margin-bottom:.4rem}
 </footer>
 
 <div class="barre-mobile">
-  <p class="barre-places"><span class="point" aria-hidden="true"></span><span>Places limitées le mardi 9h</span></p>
+  <p class="barre-places"><span class="point" aria-hidden="true"></span><span>Places limitées le lundi 20h30</span></p>
   <a class="btn btn-plein" href="#reserver">Réserver ma séance offerte</a>
 </div>
 
