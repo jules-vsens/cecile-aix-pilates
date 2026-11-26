@@ -27,7 +27,7 @@ Ouvre `index.html` dans un navigateur, c'est tout.
 Toutes les modifications se font dans `index.html`. Utilise Ctrl+F pour trouver le bon endroit.
 
 ### Changer un prix ou une formule
-Cherche `class="formules"`. Il y a trois cartes : À l'unité, Abonnement (la carte `vedette`, mise en avant) et Carte 10 séances. Quand tu changes un prix, mets aussi à jour :
+Cherche `class="formules"`. Il y a trois cartes, dans cet ordre voulu par Cécile (pousser les formules sur la durée) : Abonnement (la carte `vedette`, mise en avant), Carte 10 séances, puis À l'unité. La séance d'essai est à 10 € (bloc `class="essai"`), et le parrainage a son propre bloc (`class="parrainage"`). Quand tu changes un prix, mets aussi à jour :
 - le prix par séance (`par-seance`) et le badge d'économie (`economie`) de la carte ;
 - les conditions (`Conditions de l'abonnement et de la carte`) ;
 - la FAQ si elle en parle ;
